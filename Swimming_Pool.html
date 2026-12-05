@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pool Bar | Seda Hotel</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="detail-pages.css">
+  <style>
+    body { background: #f1c387; color: #381911; font-family: Cochin, Georgia, serif; margin: 0; }
+    .navbar { background: #a71704; }
+    .navbar-logos { align-items: center; display: flex; gap: 1rem; }
+    .navbar-logos { margin-right: auto; }
+    .navbar-logos img { filter: brightness(0) invert(1); height: 30px; width: auto; }
+    .navbar-logos .seda-logo { height: 36px; }
+    .navbar .nav-link, .navbar .navbar-brand { color: #fdfdd4; }
+    .navbar .nav-link { margin-right: 1em !important; }
+    .navbar .nav-link:hover { color: #d69b1a; }
+    .navbar-collapse { justify-content: flex-end; }
+    .detail-page { margin: 0 auto; max-width: 1120px; padding: 3rem 1.25rem; }
+    .detail-layout { align-items: center; display: grid; gap: 2rem; grid-template-columns: 1.1fr 0.9fr; }
+    .detail-image { border: 5px solid #fdfdd4; box-shadow: 0 8px 24px rgba(56, 25, 17, 0.24); display: block; height: auto; width: 100%; }
+    h1 { color: #a71704; font-weight: 700; margin-bottom: 1rem; }
+    .detail-copy { font-size: 1.1rem; line-height: 1.7; }
+    .back-link { color: #a71704; display: inline-block; font-weight: 700; margin-top: 1rem; }
+    .detail-facts { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1.5rem 0; }
+    .detail-facts div { border-left: 2px solid #a71704; padding-left: 0.75rem; }
+    .detail-facts dt { color: #6a3b2b; font-size: 0.85rem; }
+    .detail-facts dd { font-weight: 700; margin: 0.25rem 0 0; }
+    .book-now-button { background: #a71704; border: 1px solid #a71704; border-radius: 8px; box-shadow: 2px 2px 1px #ffe77e, -2px -2px 1px #ffe77e; color: #fdfdd4; display: inline-block; font-family: Georgia, 'Times New Roman', serif; margin-top: 1rem; }
+    .book-now-button:hover { background: #ffe3a5; border-color: #ffe77e; color: #a71704; text-decoration: none; }
+    .page-footer { background-color: #381911; color: #ffe3a5; padding: 60px 0 30px; text-shadow: 2px 2px 1px #c45e1b; }
+    .features { margin: 4em auto; padding: 1em; position: relative; }
+    .feature-title { color: #a71704; font-family: Cochin, Georgia, serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; text-shadow: 1px 1px 1px #381911; text-transform: uppercase; }
+    .features .form-control, .features input { border-radius: 0; }
+    .features .btn { background-color: #a71704; border: 1px solid #c45e1b; border-radius: 8px; color: #ffe3a5; margin-top: 20px; }
+    .footer-copyright { color: #fcf0d7; padding: 40px 0; }
+    @media (max-width: 767.98px) { .detail-layout { grid-template-columns: 1fr; } .detail-page { padding-top: 1.5rem; } .detail-facts { grid-template-columns: 1fr; } }
+    @media (max-width: 575.98px) { .features { margin: 0; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+    <div class="navbar-logos">
+      <a href="index.html" aria-label="Seda Hotel home"><img class="seda-logo" src="Images/seda-logo.svg" alt="Seda"></a>
+      <a href="index.html" aria-label="Ayala Land Hospitality home"><img src="Images/ayala-hospitality-logo.svg" alt="Ayala Land Hospitality"></a>
+    </div>
+    <button class="navbar-toggler navbar-dark" type="button" data-toggle="collapse" data-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="main-navigation">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#book-now">Book Now</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="detail-page">
+    <div class="detail-layout">
+      <img class="detail-image" src="Images/pool.png" alt="Poolside setting at Seda with blue-lit water and outdoor seating">
+      <section>
+        <h1>Pool Bar</h1>
+        <p class="detail-copy">Set on the 17th floor, the Pool Bar pairs city views with a relaxed spot beside the water. The menu features easy favorites such as pizza, pasta, and sandwiches, alongside shakes, cocktails, and other refreshing drinks.</p>
+        <dl class="detail-facts">
+          <div><dt>Cuisine</dt><dd>International</dd></div>
+          <div><dt>Capacity</dt><dd>30 guests</dd></div>
+          <div><dt>Hours</dt><dd>6:00 AM–9:00 PM</dd></div>
+        </dl>
+        <p>Resort-casual dress. Outdoor and rooftop seating offer a laid-back setting for a meal or a drink by the pool.</p>
+        <button id="book-now" class="btn btn-outline-secondary btn-lg book-now-button" type="button" aria-haspopup="dialog" aria-controls="bookNowModal">Book Now!</button><br>
+        <a class="official-link" href="https://ayalalandhospitality.com/en/seda/hotels/seda-central-bloc-cebu/dining/pool-bar" target="_blank" rel="noopener noreferrer">View Pool Bar details</a><br>
+        <a class="back-link" href="index.html">Back to the Seda Hotel map</a>
+      </section>
+    </div>
+  </main>
+  <footer class="page-footer" id="contact">
+    <div class="container features">
+      <div class="row">
+        <div class="col-lg-4 col-md-4 col-sm-12">
+          <h6 class="text-uppercase font-weight-bold">Additional Information</h6>
+          <p>Seda Hotel pairs modern accommodations and signature amenities with warm Filipino hospitality for business and leisure stays.</p>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-12">
+          <h6 class="text-uppercase font-weight-bold">Contact</h6>
+          <p>Astra corner Lux Drive, Vertis North, Diliman, Quezon City, Metro Manila, 1105<br>sedabgc@ayalalandhospitality.com<br>+ 27 94 58 888</p>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-12">
+          <h3 class="feature-title">Get in Touch!</h3>
+          <form class="contact-form">
+            <div class="form-group"><input type="text" class="form-control" placeholder="Name" name="name" required></div>
+            <div class="form-group"><input type="email" class="form-control" placeholder="Email Address" name="email" required></div>
+            <div class="form-group"><textarea class="form-control" rows="4" placeholder="Your Message..." required></textarea></div>
+            <input type="submit" class="btn btn-secondary btn-block" value="Send">
+            <p class="contact-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright text-center">© 2019 Copyright Seda Hotel</div>
+  </footer>
+  <div class="booking-modal" id="bookNowModal" hidden>
+    <section class="booking-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <div class="booking-header">
+        <h2 class="booking-title" id="booking-title">Reserve Your Stay</h2>
+        <button class="booking-close" type="button" data-close-booking aria-label="Close booking form">&times;</button>
+      </div>
+      <p>Choose your dates and stay details to send a reservation request.</p>
+      <form id="bookingForm">
+        <div class="booking-form-grid">
+          <label>Check-in Date<input class="form-control" type="date" name="checkIn" required></label>
+          <label>Check-out Date<input class="form-control" type="date" name="checkOut" required></label>
+          <label>Room / Space Type<select class="form-control" name="roomType"><option>Standard Guest Room</option><option>Superior Room</option><option>Dining Hall</option><option selected>Pool Bar</option><option>Function Hall / Event Space</option></select></label>
+          <label>Guests<select class="form-control" name="guests"><option>1 Guest</option><option selected>2 Guests</option><option>3+ Guests</option></select></label>
+        </div>
+        <p class="booking-status" aria-live="polite"></p>
+        <div class="booking-actions">
+          <button class="btn btn-secondary" type="button" data-close-booking>Cancel</button>
+          <button class="btn btn-primary" type="submit">Proceed to Booking</button>
+        </div>
+      </form>
+    </section>
+  </div>
+  <script src="detail-pages.js"></script>
+</body>
+</html>
