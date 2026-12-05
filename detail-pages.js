@@ -1,6 +1,6 @@
-document.querySelectorAll('.navbar-toggler').forEach(function(toggler) {
+document.querySelectorAll('[data-nav-target]').forEach(function(toggler) {
   toggler.addEventListener('click', function() {
-    var navigation = document.querySelector(this.getAttribute('data-target'));
+    var navigation = document.querySelector(this.getAttribute('data-nav-target'));
     var isExpanded = navigation.classList.toggle('show');
     this.setAttribute('aria-expanded', isExpanded);
   });
@@ -48,3 +48,11 @@ if (bookingTrigger && bookingModal && bookingForm) {
     bookingForm.reset();
   });
 }
+
+document.querySelectorAll('.contact-form').forEach(function(form) {
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    form.querySelector('.contact-status').textContent = 'Thank you for getting in touch! We have received your message and will respond shortly.';
+    form.reset();
+  });
+});
